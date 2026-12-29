@@ -27,7 +27,7 @@ The **1.5B tier** of godcoder: the public `qwen2.5:1.5b` base with the godcoder 
 **1. Published on Ollama — one command (recommended):**
 
 ```bash
-ollama run redwingedfalcon05-del/godcoder-1.5b
+ollama run redwingedfalcon05/godcoder-1.5b
 ```
 
 **2. Build it yourself from this repo:**
